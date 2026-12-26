@@ -1,5 +1,5 @@
 {
-  "channels": ["keep"],
+  "channels": ["keep", "other"],
   "stores": [],
   "currency": "INR",
   "language": "en",
