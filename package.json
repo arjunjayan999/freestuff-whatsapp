@@ -1,0 +1,20 @@
+{
+  "name": "freestuff-whatsapp",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test",
+    "pair": "node --env-file-if-exists=.env src/index.js --pair"
+  },
+  "dependencies": {
+    "baileys": "7.3.1",
+    "fastify": "5.12.10",
+    "mongodb": "8.0.0",
+    "qrcode-terminal": "0.12.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

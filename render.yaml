@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: freestuff-whatsapp
+    runtime: node
+    plan: free
+    buildCommand: corepack enable && pnpm --filter freestuff-whatsapp install --prod --frozen-lockfile
+    startCommand: node src/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24.24.0"
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_ENCRYPTION_KEY
+        sync: false
+      - key: WHATSAPP_GROUP
+        sync: false
+      - key: BRIDGE_SECRET
+        sync: false

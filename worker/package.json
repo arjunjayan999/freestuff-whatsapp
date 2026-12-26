@@ -1,0 +1,8 @@
+{
+  "name": "freestuff-ingress",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "channels": ["keep"],
+  "stores": [],
+  "currency": "INR",
+  "language": "en",
+  "timeZone": "Asia/Kolkata",
+  "template": "🎮 *{title}*\n{store} · {offer}\n{price}\n{description}\n{notice}\n{expiry}\n{link}"
+}

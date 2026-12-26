@@ -1,0 +1,17 @@
+{
+  "name": "freestuff-ingress",
+  "main": "index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "queues": {
+    "producers": [{ "binding": "OUTBOX", "queue": "freestuff-outbox" }],
+    "consumers": [{
+      "queue": "freestuff-outbox",
+      "max_batch_size": 1,
+      "max_batch_timeout": 1,
+      "max_concurrency": 1,
+      "max_retries": 100,
+      "retry_delay": 90
+    }]
+  }
+}
