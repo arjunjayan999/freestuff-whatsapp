@@ -55,7 +55,11 @@ export function whatsapp({ uri, key, target, pairing = false }) {
       if (failed || socket.status !== 'open') throw Error('WhatsApp session unavailable.')
       return { socket, group, close }
     } catch (error) {
-      if (!pairing) console.error('WhatsApp connection failed. Check pairing, group and database access.')
+      if (!pairing) console.error('WhatsApp connection failed:', {
+  message: error.message,
+  code: error.code,
+  statusCode: error.output?.statusCode
+})
       await close()
       throw error
     }
